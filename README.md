@@ -110,7 +110,7 @@ What They Helped With: Copilot for boilerplate (Express routes, React components
 Notable Prompts/Approaches: For comparison: "As procurement expert, compare [proposals JSON] to RFP [JSON]. Output: {summary, scores: {vendor: {price:0.9,...}}, recommendation: {vendor, score, reasons}}." Used few-shot examples for RFP structuring.
 What I Learned/Changed: Copilot accelerated setup but required manual tweaks for edge cases (e.g., JSON extraction regex). Switched from GPT-4 to 4o-mini after testing (faster, 90%+ accuracy on samples). Added retry logic for API calls after timeouts.
 Demo Video    
-Loom Video Link: 7-min walkthrough - RFP creation, vendor send/parse, comparison, code tour (AI/email focus)
+Loom Video Link: https://drive.google.com/file/d/1v--nWmkZqtOT4aI6oWrHyPZ6kcUK6tZp/view?usp=drive_link
 Known Limitations & Next Steps
 
 Limitations: Email polling delay (~5min); basic attachment handling (text only); no E2E tests (70% coverage).
